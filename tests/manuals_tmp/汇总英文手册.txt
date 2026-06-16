@@ -1,0 +1,2 @@
+["# Coffee machine\n# ENERGY SAVING MODE\nPress Espresso and Lungo together.<PIC>", ["Manual07_1"]]
+["# Microwave oven\n# ENERGY SAVING MODE\nPress the kitchen timer pad.<PIC>", ["Manual29_1"]]

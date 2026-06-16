@@ -1,0 +1,1 @@
+DCB107、DCB112 电池组充电中 <PIC:drill0_04> 电池组已充满 <PIC:drill0_05> 过热/过冷延迟 <PIC:drill0_06>
